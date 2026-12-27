@@ -1,1 +1,1 @@
-# god-mode-workspace
+# husker-mode-workspace
