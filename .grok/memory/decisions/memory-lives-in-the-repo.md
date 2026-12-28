@@ -3,8 +3,8 @@ title: Agent memory lives in the repo under .grok/memory
 kind: decision
 tags: [god-mode, memory]
 created: 2026-12-15
-last_used: 2026-12-15
-hits: 0
+last_used: 2026-12-28
+hits: 1
 count: 1
 source: grok-god-mode
 ---
