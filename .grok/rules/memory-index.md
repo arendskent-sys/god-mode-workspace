@@ -3,8 +3,13 @@
 Before a task, run `python3 .grok/god-mode/godmode.py memory recall "<task>"` and read
 the notes it returns. Open a file below only when its line matters to the task.
 
+## Last handoff (2026-12-29 14:38 UTC)
+done: morning brief 2026-12-29. not done: XAI_API_KEY for CI review; models.json still unset; draft PR 2 still open. next: add the Actions secret, then run godmode.py models auto.
+
 ## Decisions (1)
 - Agent memory lives in the repo under .grok/memory → `.grok/memory/decisions/memory-lives-in-the-repo.md`
 
-## Gotchas (1)
+## Gotchas (3)
+- CI review fails until XAI_API_KEY is set → `.grok/memory/gotchas/ci-review-fails-until-xai-api-key-is-set.md`
+- Cloud morning reports start with an empty ledger → `.grok/memory/gotchas/cloud-morning-reports-start-with-an-empty-ledger.md`
 - Read-only workflow agents cannot run commands, git included → `.grok/memory/gotchas/workflow-agents-readonly.md`
