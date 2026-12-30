@@ -3,8 +3,8 @@ title: Read-only workflow agents cannot run commands, git included
 kind: gotcha
 tags: [god-mode, workflows]
 created: 2026-12-15
-last_used: 2026-12-15
-hits: 0
+last_used: 2026-12-28
+hits: 1
 count: 1
 source: grok-god-mode
 ---
