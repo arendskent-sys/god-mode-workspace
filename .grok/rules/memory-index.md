@@ -3,8 +3,13 @@
 Before a task, run `python3 .grok/god-mode/godmode.py memory recall "<task>"` and read
 the notes it returns. Open a file below only when its line matters to the task.
 
+## Last handoff (2026-12-30 14:41 UTC)
+done: 2026-12-30 morning report, dashboard, draft PR list. not done: models auto, merge or close draft PRs 2 and 3. next: human assigns models and decides those drafts.
+
 ## Decisions (1)
 - Agent memory lives in the repo under .grok/memory → `.grok/memory/decisions/memory-lives-in-the-repo.md`
 
-## Gotchas (1)
+## Gotchas (3)
+- Cloud morning reports start with an empty ledger → `.grok/memory/gotchas/cloud-morning-reports-start-with-an-empty-ledger.md`
+- models.json still leaves every step on the session model → `.grok/memory/gotchas/models-json-still-leaves-every-step-on-the-session-model.md`
 - Read-only workflow agents cannot run commands, git included → `.grok/memory/gotchas/workflow-agents-readonly.md`
